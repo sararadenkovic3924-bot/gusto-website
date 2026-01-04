@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Author</title>
+
+<link rel="stylesheet" href="css/bootstrap.css">
+<link rel="stylesheet" href="fonts/font-awesome/css/font-awesome.css">
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+html, body {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f9f9f9;
+}
+
+.navbar.navbar-default {
+  background-color: #333 !important;
+  border: none;
+}
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; 
+            
+}
+
+nav.navbar {
+  background-color: #1d1616;
+  border: none;
+  z-index: 1000;
+}
+
+nav.navbar .nav > li > a {
+  color: #151212; 
+}
+
+nav.navbar .nav > li > a:hover,
+nav.navbar .nav > li.active > a {
+  color: #ffd700; 
+}
+
+
+.autor-section {
+  flex: 1;
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  flex-direction: column;
+  text-align: center;
+}
+
+.autor-section img {
+  width: 220px;   
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover; 
+  border: 2px solid #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.autor-section h2 {
+  margin-top: 20px;
+  font-weight: 700;
+  font-size: 3rem;
+  color: #333;
+}
+
+.autor-section p {
+  font-size: 2rem;
+  color: #555;
+}
+
+
+#footer {
+  background: #333;
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+}
+
+#footer a {
+  color: #fff;
+  text-decoration: underline;
+}
+.download-nav {
+  background-color: #ffd700;
+  color: #333 !important;
+  padding: 8px 16px !important;
+  border-radius: 20px;
+  margin-left: 10px;
+  font-weight: 600;
+}
+
+.download-nav:hover {
+  background-color: #fff;
+  color: #333 !important;
+}
+.navbar-nav li.zip-item {
+    white-space: nowrap;  
+    display: inline-flex; 
+    align-items: center;  
+    margin-left: 10px;   
+}
+
+
+</style>
+</head>
+<body>
+
+
+<nav id="menu" class="navbar navbar-default">
+  <div class="container"> 
+    <div class="navbar-header">
+      <a class="navbar-brand page-scroll" href="index.html" style="color:#fff;">Gusto</a>
+    </div>
+    <div>
+   <ul class="nav navbar-nav" style="width: 100%; display: flex; align-items: center;">
+    <li><a href="index.html#features" class="page-scroll">Specials</a></li>
+    <li><a href="index.html#about" class="page-scroll">About</a></li>
+    <li><a href="index.html#restaurant-menu" class="page-scroll">Menu</a></li>
+    <li><a href="index.html#team" class="page-scroll">Chef</a></li>
+    <li style="margin-left:auto;"><a href="index.html#rate-section" class="page-scroll">Rate</a></li>
+    <li><a href="index.html#contact" class="page-scroll">Contact</a></li>
+    <li><a href="autor.html" class="page-scroll">Author</a></li>
+    <li class="zip-item"><a href="projekat.zip" download class="page-scroll">Download zip</a></li>
+</ul>
+
+
+
+
+    </div>
+  </div>
+</nav>
+
+
+<section class="autor-section">
+  
+  <img src="slika.jpeg" alt="Sara Radenkovic">
+  <h2>Sara Radenković</h2>
+  <p>39/24</p>
+  <p>Web programiranje</p>
+</section>
+
+
+<div id="footer">
+  <p>&copy; 2026 Gusto. All rights reserved. Design by <a href="http://www.templatewire.com" rel="nofollow">TemplateWire</a></p>
+</div>
+
+<script src="js/jquery.1.11.1.js"></script>
+<script src="js/bootstrap.js"></script>
+</body>
+</html>
